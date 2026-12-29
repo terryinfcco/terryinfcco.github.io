@@ -3,6 +3,7 @@
 ## DutchDocs Documentation 
 
 ### Thoughts
+- ***Tags*** should all be lowercase
 - ***Flask*** is Fun
 - Practically ***Tiddlywiki*** and ***Python/Tkinter*** Make More Sense
 - ***Django*** Seems Like Using a Semi When You Just Need a Pickup

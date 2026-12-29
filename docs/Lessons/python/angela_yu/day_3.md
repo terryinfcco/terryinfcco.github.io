@@ -1,8 +1,8 @@
 ---
 tags:
-    - Python
-    - AngelaYu
-    - Udemy
+    - python
+    - angelayu
+    - udemy
 ---
 
 # 100 Days of Python

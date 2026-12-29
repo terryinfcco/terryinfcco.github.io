@@ -1,7 +1,7 @@
 ---
 tags:
     - javascript
-    - data_types
+    - datatypes
 ---
 
 ### JavaScript Data Types

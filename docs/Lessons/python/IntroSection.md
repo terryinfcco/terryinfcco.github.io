@@ -1,7 +1,7 @@
 ---
 tags:
   - python
-  - colt_steele
+  - coltsteele
 ---
 - Lots of exercises
 - Mostly later in the course

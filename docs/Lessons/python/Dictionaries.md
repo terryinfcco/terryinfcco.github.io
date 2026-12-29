@@ -1,7 +1,7 @@
 ---
 tags:
-    - Python
-    - Dictionaries
+    - python
+    - dictionaries
 ---
 
 ## Python Dictionaries

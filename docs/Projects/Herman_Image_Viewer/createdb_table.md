@@ -2,7 +2,7 @@
 tags:
   - python
   - sqlite3
-  - HermanImageViewer
+  - hermanimageviewer
 ---
 
 # Program to Create The Database and Table for the Herman Image Viewer Project

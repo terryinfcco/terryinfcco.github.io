@@ -1,8 +1,8 @@
 ---
 tags:
-    - Python
-    - AngelaYu
-    - Udemy
+    - python
+    - angelayu
+    - udemy
 ---
 
 29. Nested ELIF

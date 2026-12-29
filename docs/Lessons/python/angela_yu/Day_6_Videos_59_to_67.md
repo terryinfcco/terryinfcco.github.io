@@ -1,8 +1,8 @@
 ---
 tags:
-    - Python
-    - AngelaYu
-    - Udemy
+    - python
+    - angelayu
+    - udemy
 ---
 
 59. Indentation:  spaces or tabs both work, but not together

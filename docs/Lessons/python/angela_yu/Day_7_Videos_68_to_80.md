@@ -1,8 +1,8 @@
 ---
 tags:
-    - Python
-    - AngelaYu
-    - Udemy
+    - python
+    - angelayu
+    - udemy
 ---
 
 79. Functions With Inputs 

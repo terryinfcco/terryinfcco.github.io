@@ -1,5 +1,5 @@
 ---
-tags: [Functions Python]
+tags: [functions python]
 ---
 
 ## Python Functions

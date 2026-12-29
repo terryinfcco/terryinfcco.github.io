@@ -2,7 +2,7 @@
 tags:
   - python
   - sqlite3
-  - HermanImageViewer
+  - hermanimageviewer
 ---
 # Actual Herman Image Viewer Program
 

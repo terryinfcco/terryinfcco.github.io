@@ -1,6 +1,6 @@
 ---
 tags:
-  - MkDocs
+  - mkdocs
 ---
 # Create MkDocs Documentation Site Thomas Wilde Video
 ### Normal Install Stuff

@@ -1,7 +1,7 @@
 ---
 tags:
-    - Dave_Gray
-    - Django
+    - davegray
+    - django
 ---
 # 1e Static Files and CSS
 - Put a `static` folder at the same level as the templates folder. And a folder in there called css.

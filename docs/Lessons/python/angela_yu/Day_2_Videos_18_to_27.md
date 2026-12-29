@@ -1,8 +1,8 @@
 ---
 tags:
-    - Python
-    - AngelaYu
-    - Udemy
+    - python
+    - angelayu
+    - udemy
 ---
     20. Math Operators: plus, minus, multiply, divide, to the power ( +,  -, * ,  /,  ** )
 	- Division always results in float 

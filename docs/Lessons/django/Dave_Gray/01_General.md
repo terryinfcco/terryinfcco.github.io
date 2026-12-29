@@ -1,7 +1,7 @@
 ---
 tags:
-    - Dave_Gray
-    - Django
+    - davegray
+    - django
 ---
 
 # 1a General Info Dave Gray Django YouTube Series

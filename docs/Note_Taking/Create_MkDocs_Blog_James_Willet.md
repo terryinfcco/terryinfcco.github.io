@@ -1,6 +1,6 @@
 ---
 tags:
-  - MkDocs
+  - mkdocs
 ---
 
 # Create MkDocs Blog James Willet Video 

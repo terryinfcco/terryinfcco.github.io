@@ -2,7 +2,7 @@
 tags:
   - python
   - sqlite3
-  - HermanImageViewer
+  - hermanimageviewer
 ---
 # Initial Fill of Database for Herman Image View Project
 

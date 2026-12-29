@@ -1,7 +1,7 @@
 ---
 tags:
-    - Dave_Gray
-    - Django
+    - davegray
+    - django
 ---
 
 # 1b Django Install and Test
