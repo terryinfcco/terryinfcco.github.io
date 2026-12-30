@@ -9,28 +9,28 @@
       
       
       
-        <link rel="prev" href="../PMW%20RPi%20Lesson%2010/">
+        <link rel="prev" href="../Lesson_1_3/">
       
       
-        <link rel="next" href="../PMW%20RPi%20Lesson%2014/">
+        <link rel="next" href="../PMW%20RPi%20Lesson%2010/">
       
       
         
       
       
-      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <link rel="icon" href="../../../../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
-        <title>PMW RPi Lesson 11 - My Docs</title>
+        <title>2. Paul McWhorter Lesson 4 Understanding and Using GPIO pins - My Docs</title>
       
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -49,7 +49,7 @@
       
     
     
-    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#understanding-rgb-led" class="md-skip">
+        <a href="#2-paul-mcwhorter-lesson-4-understanding-and-using-gpio-pins" class="md-skip">
           Skip to content
         </a>
       
@@ -90,7 +90,7 @@
 
 <header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../../../.." title="My Docs" class="md-header__button md-logo" aria-label="My Docs" data-md-component="logo">
+    <a href="../../../../.." title="My Docs" class="md-header__button md-logo" aria-label="My Docs" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -110,7 +110,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              PMW RPi Lesson 11
+              2. Paul McWhorter Lesson 4 Understanding and Using GPIO pins
             
           </span>
         </div>
@@ -203,7 +203,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../../.." class="md-tabs__link">
+      <a href="../../../../.." class="md-tabs__link">
         
   
   
@@ -222,7 +222,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../../../tags/" class="md-tabs__link">
+      <a href="../../../../../tags/" class="md-tabs__link">
         
   
   
@@ -263,7 +263,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../../Pico/Lesson_1/" class="md-tabs__link">
+        <a href="../../../Pico/Lesson_1/" class="md-tabs__link">
           
   
   
@@ -289,7 +289,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../../Note_Taking/Create_MkDocs_Blog_James_Willet/" class="md-tabs__link">
+        <a href="../../../../../Note_Taking/Create_MkDocs_Blog_James_Willet/" class="md-tabs__link">
           
   
   
@@ -316,7 +316,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../../Projects/Herman_Image_Viewer/createdb_table/" class="md-tabs__link">
+        <a href="../../../../../Projects/Herman_Image_Viewer/createdb_table/" class="md-tabs__link">
           
   
   
@@ -339,7 +339,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../../../about/about/" class="md-tabs__link">
+        <a href="../../../../../about/about/" class="md-tabs__link">
           
   
   
@@ -379,7 +379,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../../../.." title="My Docs" class="md-nav__button md-logo" aria-label="My Docs" data-md-component="logo">
+    <a href="../../../../.." title="My Docs" class="md-nav__button md-logo" aria-label="My Docs" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -397,7 +397,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../.." class="md-nav__link">
+      <a href="../../../../.." class="md-nav__link">
         
   
   
@@ -424,7 +424,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../tags/" class="md-nav__link">
+      <a href="../../../../../tags/" class="md-nav__link">
         
   
   
@@ -608,7 +608,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Pico/Lesson_1/" class="md-nav__link">
+      <a href="../../../Pico/Lesson_1/" class="md-nav__link">
         
   
   
@@ -636,7 +636,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Pico/Lesson_2/" class="md-nav__link">
+      <a href="../../../Pico/Lesson_2/" class="md-nav__link">
         
   
   
@@ -664,7 +664,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../Pico/Lesson_5/" class="md-nav__link">
+      <a href="../../../Pico/Lesson_5/" class="md-nav__link">
         
   
   
@@ -749,6 +749,58 @@
                 
   
   
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_2_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_1_2_1" id="__nav_3_1_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PaulMcWhorter
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_1_2_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_1_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    PaulMcWhorter
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
@@ -777,10 +829,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../Lesson_4/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Paul McWhorter Lesson 4 Understanding and Using GPIO pins
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -796,6 +875,48 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#gpio-pins" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GPIO Pins
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bread-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bread board
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -833,35 +954,10 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    PMW RPi Lesson 11
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../PMW%20RPi%20Lesson%2011/" class="md-nav__link">
         
   
   
@@ -877,35 +973,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#understanding-rgb-led" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Understanding RGB LED
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -1087,6 +1154,100 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1_2_2" id="__nav_3_1_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SunfounderTutorial
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_3_1_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    SunfounderTutorial
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../SunfounderTutorial/1_1_1_Blinking_LED/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1.1.1 Blinking Led
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1202,7 +1363,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/01_General/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/01_General/" class="md-nav__link">
         
   
   
@@ -1230,7 +1391,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/02_Install_Test/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/02_Install_Test/" class="md-nav__link">
         
   
   
@@ -1258,7 +1419,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/03_Simple_Web_Pages/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/03_Simple_Web_Pages/" class="md-nav__link">
         
   
   
@@ -1286,7 +1447,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/04_Django_Templates/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/04_Django_Templates/" class="md-nav__link">
         
   
   
@@ -1314,7 +1475,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/05_Static_Files_and_CSS/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/05_Static_Files_and_CSS/" class="md-nav__link">
         
   
   
@@ -1342,7 +1503,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../django/Dave_Gray/06_Static_Files_and_Javascript/" class="md-nav__link">
+      <a href="../../../../django/Dave_Gray/06_Static_Files_and_Javascript/" class="md-nav__link">
         
   
   
@@ -1486,7 +1647,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../flask/angela/Day%2041/" class="md-nav__link">
+      <a href="../../../../flask/angela/Day%2041/" class="md-nav__link">
         
   
   
@@ -1572,7 +1733,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../flask/miguel/ch1/" class="md-nav__link">
+      <a href="../../../../flask/miguel/ch1/" class="md-nav__link">
         
   
   
@@ -1600,7 +1761,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../flask/miguel/ch2/" class="md-nav__link">
+      <a href="../../../../flask/miguel/ch2/" class="md-nav__link">
         
   
   
@@ -1686,7 +1847,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../flask/neural/flask1/" class="md-nav__link">
+      <a href="../../../../flask/neural/flask1/" class="md-nav__link">
         
   
   
@@ -1714,7 +1875,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../flask/neural/flask2/" class="md-nav__link">
+      <a href="../../../../flask/neural/flask2/" class="md-nav__link">
         
   
   
@@ -1808,7 +1969,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Assignment_Operators/" class="md-nav__link">
+      <a href="../../../../python/Assignment_Operators/" class="md-nav__link">
         
   
   
@@ -1836,7 +1997,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Conditional_Statements/" class="md-nav__link">
+      <a href="../../../../python/Conditional_Statements/" class="md-nav__link">
         
   
   
@@ -1864,7 +2025,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Convert_Data_Types/" class="md-nav__link">
+      <a href="../../../../python/Convert_Data_Types/" class="md-nav__link">
         
   
   
@@ -1892,7 +2053,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Data_types/" class="md-nav__link">
+      <a href="../../../../python/Data_types/" class="md-nav__link">
         
   
   
@@ -1920,7 +2081,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Dictionaries/" class="md-nav__link">
+      <a href="../../../../python/Dictionaries/" class="md-nav__link">
         
   
   
@@ -1948,7 +2109,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Functions/" class="md-nav__link">
+      <a href="../../../../python/Functions/" class="md-nav__link">
         
   
   
@@ -1976,7 +2137,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Input_Function/" class="md-nav__link">
+      <a href="../../../../python/Input_Function/" class="md-nav__link">
         
   
   
@@ -2004,7 +2165,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/IntroSection/" class="md-nav__link">
+      <a href="../../../../python/IntroSection/" class="md-nav__link">
         
   
   
@@ -2032,7 +2193,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Introduction%20%282%29/" class="md-nav__link">
+      <a href="../../../../python/Introduction%20%282%29/" class="md-nav__link">
         
   
   
@@ -2060,7 +2221,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Introduction/" class="md-nav__link">
+      <a href="../../../../python/Introduction/" class="md-nav__link">
         
   
   
@@ -2088,7 +2249,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Len_Function/" class="md-nav__link">
+      <a href="../../../../python/Len_Function/" class="md-nav__link">
         
   
   
@@ -2116,7 +2277,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Lists/" class="md-nav__link">
+      <a href="../../../../python/Lists/" class="md-nav__link">
         
   
   
@@ -2144,7 +2305,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Loops/" class="md-nav__link">
+      <a href="../../../../python/Loops/" class="md-nav__link">
         
   
   
@@ -2172,7 +2333,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Math_Operators/" class="md-nav__link">
+      <a href="../../../../python/Math_Operators/" class="md-nav__link">
         
   
   
@@ -2200,7 +2361,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Modules/" class="md-nav__link">
+      <a href="../../../../python/Modules/" class="md-nav__link">
         
   
   
@@ -2228,7 +2389,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/None/" class="md-nav__link">
+      <a href="../../../../python/None/" class="md-nav__link">
         
   
   
@@ -2256,7 +2417,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Numeric-Functions/" class="md-nav__link">
+      <a href="../../../../python/Numeric-Functions/" class="md-nav__link">
         
   
   
@@ -2284,7 +2445,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/OOP_Chapter2/" class="md-nav__link">
+      <a href="../../../../python/OOP_Chapter2/" class="md-nav__link">
         
   
   
@@ -2312,7 +2473,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/OOP_Videos/" class="md-nav__link">
+      <a href="../../../../python/OOP_Videos/" class="md-nav__link">
         
   
   
@@ -2340,7 +2501,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/OS_Module/" class="md-nav__link">
+      <a href="../../../../python/OS_Module/" class="md-nav__link">
         
   
   
@@ -2368,7 +2529,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Print/" class="md-nav__link">
+      <a href="../../../../python/Print/" class="md-nav__link">
         
   
   
@@ -2396,7 +2557,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Python_Classes/" class="md-nav__link">
+      <a href="../../../../python/Python_Classes/" class="md-nav__link">
         
   
   
@@ -2424,7 +2585,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Python_Comments/" class="md-nav__link">
+      <a href="../../../../python/Python_Comments/" class="md-nav__link">
         
   
   
@@ -2452,7 +2613,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/README%20%286%29/" class="md-nav__link">
+      <a href="../../../../python/README%20%286%29/" class="md-nav__link">
         
   
   
@@ -2480,7 +2641,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Start%20of%20Book/" class="md-nav__link">
+      <a href="../../../../python/Start%20of%20Book/" class="md-nav__link">
         
   
   
@@ -2508,7 +2669,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/String_Concatenation/" class="md-nav__link">
+      <a href="../../../../python/String_Concatenation/" class="md-nav__link">
         
   
   
@@ -2536,7 +2697,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/String_Formatting/" class="md-nav__link">
+      <a href="../../../../python/String_Formatting/" class="md-nav__link">
         
   
   
@@ -2564,7 +2725,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/String_Functions/" class="md-nav__link">
+      <a href="../../../../python/String_Functions/" class="md-nav__link">
         
   
   
@@ -2592,7 +2753,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Strings/" class="md-nav__link">
+      <a href="../../../../python/Strings/" class="md-nav__link">
         
   
   
@@ -2620,7 +2781,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/TWT%20Python%20Development%20Environment%20%282%29/" class="md-nav__link">
+      <a href="../../../../python/TWT%20Python%20Development%20Environment%20%282%29/" class="md-nav__link">
         
   
   
@@ -2648,7 +2809,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/TWT%20Python%20Development%20Environment/" class="md-nav__link">
+      <a href="../../../../python/TWT%20Python%20Development%20Environment/" class="md-nav__link">
         
   
   
@@ -2676,7 +2837,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Tuples/" class="md-nav__link">
+      <a href="../../../../python/Tuples/" class="md-nav__link">
         
   
   
@@ -2704,7 +2865,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Type_Function/" class="md-nav__link">
+      <a href="../../../../python/Type_Function/" class="md-nav__link">
         
   
   
@@ -2732,7 +2893,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Understanding%20Classes%20and%20Objects/" class="md-nav__link">
+      <a href="../../../../python/Understanding%20Classes%20and%20Objects/" class="md-nav__link">
         
   
   
@@ -2760,7 +2921,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Upgrading%20a%20Package%20With%20PIP/" class="md-nav__link">
+      <a href="../../../../python/Upgrading%20a%20Package%20With%20PIP/" class="md-nav__link">
         
   
   
@@ -2788,7 +2949,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/Variables%20%282%29/" class="md-nav__link">
+      <a href="../../../../python/Variables%20%282%29/" class="md-nav__link">
         
   
   
@@ -2816,7 +2977,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/basic_template%20guizero/" class="md-nav__link">
+      <a href="../../../../python/basic_template%20guizero/" class="md-nav__link">
         
   
   
@@ -2844,7 +3005,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/calc_pseudo_code/" class="md-nav__link">
+      <a href="../../../../python/calc_pseudo_code/" class="md-nav__link">
         
   
   
@@ -2872,7 +3033,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/calc_with_eval_pseudo_code/" class="md-nav__link">
+      <a href="../../../../python/calc_with_eval_pseudo_code/" class="md-nav__link">
         
   
   
@@ -2900,7 +3061,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/data_type_conversion/" class="md-nav__link">
+      <a href="../../../../python/data_type_conversion/" class="md-nav__link">
         
   
   
@@ -2928,7 +3089,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_images.md/" class="md-nav__link">
+      <a href="../../../../python/guizero_images.md/" class="md-nav__link">
         
   
   
@@ -2956,7 +3117,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_install/" class="md-nav__link">
+      <a href="../../../../python/guizero_install/" class="md-nav__link">
         
   
   
@@ -2984,7 +3145,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_text_widget.md/" class="md-nav__link">
+      <a href="../../../../python/guizero_text_widget.md/" class="md-nav__link">
         
   
   
@@ -3012,7 +3173,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_window_background.md/" class="md-nav__link">
+      <a href="../../../../python/guizero_window_background.md/" class="md-nav__link">
         
   
   
@@ -3040,7 +3201,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_window_background_color/" class="md-nav__link">
+      <a href="../../../../python/guizero_window_background_color/" class="md-nav__link">
         
   
   
@@ -3068,7 +3229,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_window_title/" class="md-nav__link">
+      <a href="../../../../python/guizero_window_title/" class="md-nav__link">
         
   
   
@@ -3096,7 +3257,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/guizero_window_title.md/" class="md-nav__link">
+      <a href="../../../../python/guizero_window_title.md/" class="md-nav__link">
         
   
   
@@ -3124,7 +3285,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/idle_ide/" class="md-nav__link">
+      <a href="../../../../python/idle_ide/" class="md-nav__link">
         
   
   
@@ -3152,7 +3313,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/input/" class="md-nav__link">
+      <a href="../../../../python/input/" class="md-nav__link">
         
   
   
@@ -3180,7 +3341,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/install_guizero/" class="md-nav__link">
+      <a href="../../../../python/install_guizero/" class="md-nav__link">
         
   
   
@@ -3208,7 +3369,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/math_operators2/" class="md-nav__link">
+      <a href="../../../../python/math_operators2/" class="md-nav__link">
         
   
   
@@ -3236,7 +3397,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/print2/" class="md-nav__link">
+      <a href="../../../../python/print2/" class="md-nav__link">
         
   
   
@@ -3264,7 +3425,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/push_button/" class="md-nav__link">
+      <a href="../../../../python/push_button/" class="md-nav__link">
         
   
   
@@ -3292,7 +3453,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/python_venv/" class="md-nav__link">
+      <a href="../../../../python/python_venv/" class="md-nav__link">
         
   
   
@@ -3320,7 +3481,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/python_venv2/" class="md-nav__link">
+      <a href="../../../../python/python_venv2/" class="md-nav__link">
         
   
   
@@ -3348,7 +3509,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/strings2/" class="md-nav__link">
+      <a href="../../../../python/strings2/" class="md-nav__link">
         
   
   
@@ -3376,7 +3537,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/text_box/" class="md-nav__link">
+      <a href="../../../../python/text_box/" class="md-nav__link">
         
   
   
@@ -3404,7 +3565,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/variables/" class="md-nav__link">
+      <a href="../../../../python/variables/" class="md-nav__link">
         
   
   
@@ -3432,7 +3593,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/virtual_environment%20%283%29/" class="md-nav__link">
+      <a href="../../../../python/virtual_environment%20%283%29/" class="md-nav__link">
         
   
   
@@ -3510,7 +3671,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/" class="md-nav__link">
         
   
   
@@ -3538,7 +3699,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/100%20Days/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/100%20Days/" class="md-nav__link">
         
   
   
@@ -3566,7 +3727,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/100_Days_Notes/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/100_Days_Notes/" class="md-nav__link">
         
   
   
@@ -3594,7 +3755,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Angela_Yu_Python_Day_01/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Angela_Yu_Python_Day_01/" class="md-nav__link">
         
   
   
@@ -3622,7 +3783,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Angela_Yu_Python_Day_09/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Angela_Yu_Python_Day_09/" class="md-nav__link">
         
   
   
@@ -3650,7 +3811,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Angela_Yu_Python_Day_10/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Angela_Yu_Python_Day_10/" class="md-nav__link">
         
   
   
@@ -3678,7 +3839,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_17/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_17/" class="md-nav__link">
         
   
   
@@ -3706,7 +3867,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_1_Videos_1_to_17/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_1_Videos_1_to_17/" class="md-nav__link">
         
   
   
@@ -3734,7 +3895,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_2_Videos_18_to_27/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_2_Videos_18_to_27/" class="md-nav__link">
         
   
   
@@ -3762,7 +3923,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_3_Videos_28_to_40/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_3_Videos_28_to_40/" class="md-nav__link">
         
   
   
@@ -3790,7 +3951,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_4_Videos_41_to_49/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_4_Videos_41_to_49/" class="md-nav__link">
         
   
   
@@ -3818,7 +3979,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_5_Videos_50_to_58/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_5_Videos_50_to_58/" class="md-nav__link">
         
   
   
@@ -3846,7 +4007,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_6_Videos_59_to_67/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_6_Videos_59_to_67/" class="md-nav__link">
         
   
   
@@ -3874,7 +4035,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_7_Videos_68_to_80/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_7_Videos_68_to_80/" class="md-nav__link">
         
   
   
@@ -3902,7 +4063,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Day_8_Videos_81_to_90/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Day_8_Videos_81_to_90/" class="md-nav__link">
         
   
   
@@ -3930,7 +4091,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/Intro/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/Intro/" class="md-nav__link">
         
   
   
@@ -3958,7 +4119,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/day_1/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/day_1/" class="md-nav__link">
         
   
   
@@ -3986,7 +4147,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/day_2/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/day_2/" class="md-nav__link">
         
   
   
@@ -4014,7 +4175,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../python/angela_yu/day_3/" class="md-nav__link">
+      <a href="../../../../python/angela_yu/day_3/" class="md-nav__link">
         
   
   
@@ -4108,7 +4269,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/04_Create_SQLite_Connection/" class="md-nav__link">
+      <a href="../../../../sqlite3/04_Create_SQLite_Connection/" class="md-nav__link">
         
   
   
@@ -4136,7 +4297,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/05_Create_Database_Table/" class="md-nav__link">
+      <a href="../../../../sqlite3/05_Create_Database_Table/" class="md-nav__link">
         
   
   
@@ -4164,7 +4325,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/06_Insert_One_Record_Into_the_Table/" class="md-nav__link">
+      <a href="../../../../sqlite3/06_Insert_One_Record_Into_the_Table/" class="md-nav__link">
         
   
   
@@ -4192,7 +4353,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/07_Insert_Many_Records_Into_the_Table/" class="md-nav__link">
+      <a href="../../../../sqlite3/07_Insert_Many_Records_Into_the_Table/" class="md-nav__link">
         
   
   
@@ -4220,7 +4381,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/08_Query_and_Fetchall/" class="md-nav__link">
+      <a href="../../../../sqlite3/08_Query_and_Fetchall/" class="md-nav__link">
         
   
   
@@ -4248,7 +4409,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/09_Format_Results/" class="md-nav__link">
+      <a href="../../../../sqlite3/09_Format_Results/" class="md-nav__link">
         
   
   
@@ -4276,7 +4437,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/10_Primary_Key_ID/" class="md-nav__link">
+      <a href="../../../../sqlite3/10_Primary_Key_ID/" class="md-nav__link">
         
   
   
@@ -4304,7 +4465,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/11_Where_Clause/" class="md-nav__link">
+      <a href="../../../../sqlite3/11_Where_Clause/" class="md-nav__link">
         
   
   
@@ -4332,7 +4493,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/12_Update_Records/" class="md-nav__link">
+      <a href="../../../../sqlite3/12_Update_Records/" class="md-nav__link">
         
   
   
@@ -4360,7 +4521,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/13_Delete_Record/" class="md-nav__link">
+      <a href="../../../../sqlite3/13_Delete_Record/" class="md-nav__link">
         
   
   
@@ -4388,7 +4549,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/14_Order_Results/" class="md-nav__link">
+      <a href="../../../../sqlite3/14_Order_Results/" class="md-nav__link">
         
   
   
@@ -4416,7 +4577,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/15_And_Or/" class="md-nav__link">
+      <a href="../../../../sqlite3/15_And_Or/" class="md-nav__link">
         
   
   
@@ -4444,7 +4605,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/16_Limiting_Results/" class="md-nav__link">
+      <a href="../../../../sqlite3/16_Limiting_Results/" class="md-nav__link">
         
   
   
@@ -4472,7 +4633,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/17_Drop_Table/" class="md-nav__link">
+      <a href="../../../../sqlite3/17_Drop_Table/" class="md-nav__link">
         
   
   
@@ -4500,7 +4661,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../sqlite3/19-tkinter-sqlite3-lesson1/" class="md-nav__link">
+      <a href="../../../../sqlite3/19-tkinter-sqlite3-lesson1/" class="md-nav__link">
         
   
   
@@ -4636,7 +4797,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../tkinter/christian/readme/" class="md-nav__link">
+      <a href="../../../../tkinter/christian/readme/" class="md-nav__link">
         
   
   
@@ -4730,7 +4891,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../webdev/DataTypes/" class="md-nav__link">
+      <a href="../../../../webdev/DataTypes/" class="md-nav__link">
         
   
   
@@ -4823,7 +4984,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Note_Taking/Create_MkDocs_Blog_James_Willet/" class="md-nav__link">
+      <a href="../../../../../Note_Taking/Create_MkDocs_Blog_James_Willet/" class="md-nav__link">
         
   
   
@@ -4851,7 +5012,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Note_Taking/MkDocs_Thomas_Wilde_YouTube/" class="md-nav__link">
+      <a href="../../../../../Note_Taking/MkDocs_Thomas_Wilde_YouTube/" class="md-nav__link">
         
   
   
@@ -4879,7 +5040,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Note_Taking/nvim_seth/" class="md-nav__link">
+      <a href="../../../../../Note_Taking/nvim_seth/" class="md-nav__link">
         
   
   
@@ -5014,7 +5175,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Projects/Herman_Image_Viewer/createdb_table/" class="md-nav__link">
+      <a href="../../../../../Projects/Herman_Image_Viewer/createdb_table/" class="md-nav__link">
         
   
   
@@ -5042,7 +5203,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Projects/Herman_Image_Viewer/fill_db_table/" class="md-nav__link">
+      <a href="../../../../../Projects/Herman_Image_Viewer/fill_db_table/" class="md-nav__link">
         
   
   
@@ -5070,7 +5231,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../Projects/Herman_Image_Viewer/gt_image_viewer/" class="md-nav__link">
+      <a href="../../../../../Projects/Herman_Image_Viewer/gt_image_viewer/" class="md-nav__link">
         
   
   
@@ -5163,7 +5324,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../../../about/about/" class="md-nav__link">
+      <a href="../../../../../about/about/" class="md-nav__link">
         
   
   
@@ -5208,6 +5369,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -5216,10 +5379,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#understanding-rgb-led" class="md-nav__link">
+  <a href="#gpio-pins" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Understanding RGB LED
+        GPIO Pins
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bread-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bread board
       
     </span>
   </a>
@@ -5241,37 +5415,72 @@
                 
                   
 
+  <nav class="md-tags" >
+    
+      
+      
+      
+      
+        <a href="../../../../../Note_Taking/MkDocs_Thomas_Wilde_YouTube/#tag:led" class="md-tag">led</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../../../../Note_Taking/MkDocs_Thomas_Wilde_YouTube/#tag:paulmcwhorter" class="md-tag">paulmcwhorter</a>
+      
+    
+      
+      
+      
+      
+        <a href="../../../../../Note_Taking/MkDocs_Thomas_Wilde_YouTube/#tag:raspberrypi" class="md-tag">raspberrypi</a>
+      
+    
+  </nav>
 
 
-  <h1>PMW RPi Lesson 11</h1>
 
-<h2 id="understanding-rgb-led">Understanding RGB LED</h2>
+<h1 id="2-paul-mcwhorter-lesson-4-understanding-and-using-gpio-pins">2. Paul McWhorter Lesson 4 Understanding and Using GPIO pins</h1>
 <ul>
-<li>Red Green Blue LED </li>
-<li>Need: 3 mf Jumpers - use red, green, blue (no green), using yellow</li>
-<li>RGB LED-4 leds, clear - Ground is longest leg.</li>
-<li>3-330 Ohm resistors </li>
-<li>Typically RGB LED Left to Right: Red, gnd, green, blue</li>
-<li>GND to Pin 39 </li>
-<li>Blue to 330 resistor to pin 33 </li>
-<li>Green to 330 resistor to pin 35 </li>
-<li>Red to 330 resistor to Pin 37 </li>
-<li>in Python 3 shell 
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>import RPi.GPIO as GPIO 
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>GPIO.setmode(GPIO.BOARD) 
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>rPin = 37 
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>gPin = 35 
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>bPin = 33 
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>GPIO.setup (rPin, GPIO.OUT) 
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>GPIO.setup (gPin, GPIO.OUT) 
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>GPIO.setup (bPin, GPIO.OUT) 
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>GPIO.output(rPin, 1) # then 0
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>GPIO.output(gPin, 1) # then 0
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>GPIO.output(bPin, 1) # then 0
-</span></code></pre></div></li>
-<li>Homework Buttons to furn on &amp; off each color </li>
-<li>I did well on this homework Lesson 12 </li>
+<li>Pi 3 is 192.168.86.35, hostname: pi400sd </li>
+</ul>
+<h2 id="gpio-pins">GPIO Pins</h2>
+<ul>
+<li>PIN 1 is inside pin furthest from USB ports. </li>
+<li>Pins on breadboard top left = pin 1, top right pin 2 </li>
+<li>bottom left 39, bottom right 40. </li>
+<li>2 columns - left / inside pins odd, right outside pins even. </li>
+<li>Other numbering systems, have to explicitly tell python which system you're using. </li>
+<li>2 3.3v fixed output </li>
+<li>2 5v fixed output </li>
+<li>6 grounds </li>
+<li>Some Pins GPIO only 11-15, 29-57, 10, 12, 16, 18, 22, 32, 36-40</li>
+<li>Some dual purpose - he doesn't use these for GPIO: I2C, SP1, UART </li>
+</ul>
+<h2 id="bread-board">Bread board</h2>
+<ul>
+<li>colums connected but not across center </li>
+<li>rows not connected </li>
+<li>When wiring start at plus when hooking up, </li>
+<li>GPIO --&gt; resistor --&gt; led long leg → led short leg --&gt; ground</li>
+<li>1st circuit uses pin 9 gnd, pin 11 GPIO (+), 330 ohm resistor </li>
+<li>Direction of resistor doesn't matter. </li>
+<li>Confirm circuit works by connecting to pin 1 which is 3.3V </li>
+<li>He did this using the python shell</li>
+</ul>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="nn">RPi.GPIO</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">GPIO</span> <span class="c1">#import library </span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="n">GPIO</span><span class="o">.</span><span class="n">setmode</span><span class="p">(</span><span class="n">GPIO</span><span class="o">.</span><span class="n">BOARD</span><span class="p">)</span> <span class="c1">#Set mode to BOARD (not BCM) </span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">GPIO</span><span class="o">.</span><span class="n">setup</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="n">GPIO</span><span class="o">.</span><span class="n">OUT</span><span class="p">)</span> <span class="c1">#Pin 11 is an output </span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">GPIO</span><span class="o">.</span><span class="n">output</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span> <span class="c1"># Turn on LED. 1 also works</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">GPIO</span><span class="o">.</span><span class="n">output</span> <span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span> <span class="c1"># Turn off LED. O also works </span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="n">GPIO</span><span class="p">,</span> <span class="n">cleanup</span> <span class="p">()</span> <span class="c1"># reset GPIO pins </span>
+</span></code></pre></div>
+<ul>
+<li>Redid using BCM and pin 17 </li>
+<li>Also talked about import time, time.sleep () </li>
+<li>Homework - write Program that asks user how times do you want to blink LED, then blink LED and ask again. </li>
 </ul>
 
 
@@ -5279,6 +5488,9 @@
 
 
 
+
+  
+  
 
 
 
@@ -5322,10 +5534,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "content.code.copy"], "search": "../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "content.code.copy"], "search": "../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
